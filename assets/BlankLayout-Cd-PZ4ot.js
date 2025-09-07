@@ -1,0 +1,1 @@
+import{_ as o,b as t,a as n,o as c,f as r}from"./index-mp7QE5fg.js";const s={},a={class:"container-fluid"};function _(i,f){const e=t("router-view");return c(),n("div",a,[r(e)])}const d=o(s,[["render",_]]);export{d as default};

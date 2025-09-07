@@ -1,0 +1,1 @@
+import{_ as a,a as t}from"./FooterRow-BGWA37VE.js";import{b as n,a as s,o as r,f as e}from"./index-mp7QE5fg.js";const _={class:"container-fluid"},l={__name:"MainBlankLayout",setup(c){return(i,m)=>{const o=n("router-view");return r(),s("div",_,[e(a),e(o),e(t)])}}};export{l as default};

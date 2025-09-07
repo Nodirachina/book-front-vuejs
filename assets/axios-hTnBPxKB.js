@@ -1,0 +1,1 @@
+import{a as t}from"./index-Dq7h7Pqt.js";t.interceptors.request.use(e=>(e.headers.Authorization="Bearer "+localStorage.getItem("token"),e.headers["Content-Type"]="application/ld+json",e.baseURL="http://localhost:8505/api",e));
